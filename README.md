@@ -8,7 +8,9 @@ Entry for the make.fun bounty [Self-Incriminating Bug Lines](https://make.fun/bo
 
 ## Entry text
 
-> Doorbell thinks I'm a visitor since I hung a full-length mirror opposite it
+> In 214 holiday photos, the photo app tags my thumb as family
 
-`main.py` (Python standard library only) writes that line, with no trailing
-newline, to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
+The reporter's own thumb has wandered into 214 holiday photos, often
+enough that the photo app has promoted it to family. `main.py` (Python
+standard library only) writes that line, with no trailing newline, to
+`/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
